@@ -1,6 +1,6 @@
 # Europe’s Reliability Gap Atlas
 
-A static React and TypeScript atlas for comparing country-level electricity reliability with country and NUTS 2 electricity, economy, and quality-of-life data. Missing source observations remain missing.
+A Python and TypeScript atlas for comparing country-level electricity reliability with country and NUTS 2 electricity, economy, and quality-of-life data. Missing source observations remain missing.
 
 This project is an extension of my STA130 project, applying statistical reasoning and data visualization to electricity reliability across Europe.
 
