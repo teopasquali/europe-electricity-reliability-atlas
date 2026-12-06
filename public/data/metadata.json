@@ -1,0 +1,166 @@
+{
+  "retrievedAt": "2026-11-16T04:12:14.533012+00:00",
+  "sources": {
+    "saidi_unplanned_excl_exceptional": {
+      "url": "https://www.ceer.eu/publication/ceer-benchmarking-report-7-1-on-the-continuity-of-electricity-and-gas-supply/",
+      "name": "CEER Benchmarking Report 7.1",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "See CEER report and national source terms."
+    },
+    "saifi_unplanned_excl_exceptional": {
+      "url": "https://www.ceer.eu/publication/ceer-benchmarking-report-7-1-on-the-continuity-of-electricity-and-gas-supply/",
+      "name": "CEER Benchmarking Report 7.1",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "See CEER report and national source terms."
+    },
+    "saidi_planned": {
+      "url": "https://www.ceer.eu/publication/ceer-benchmarking-report-7-1-on-the-continuity-of-electricity-and-gas-supply/",
+      "name": "CEER Benchmarking Report 7.1",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "See CEER report and national source terms."
+    },
+    "saidi_unplanned_incl_exceptional": {
+      "url": "https://www.ceer.eu/publication/ceer-benchmarking-report-7-1-on-the-continuity-of-electricity-and-gas-supply/",
+      "name": "CEER Benchmarking Report 7.1",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "See CEER report and national source terms."
+    },
+    "saifi_planned": {
+      "url": "https://www.ceer.eu/publication/ceer-benchmarking-report-7-1-on-the-continuity-of-electricity-and-gas-supply/",
+      "name": "CEER Benchmarking Report 7.1",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "See CEER report and national source terms."
+    },
+    "saifi_unplanned_incl_exceptional": {
+      "url": "https://www.ceer.eu/publication/ceer-benchmarking-report-7-1-on-the-continuity-of-electricity-and-gas-supply/",
+      "name": "CEER Benchmarking Report 7.1",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "See CEER report and national source terms."
+    },
+    "caidi": {
+      "url": "https://www.ceer.eu/publication/ceer-benchmarking-report-7-1-on-the-continuity-of-electricity-and-gas-supply/",
+      "name": "Derived from CEER Benchmarking Report 7.1",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "See CEER report and national source terms."
+    },
+    "saidi_exceptional_gap": {
+      "url": "https://www.ceer.eu/publication/ceer-benchmarking-report-7-1-on-the-continuity-of-electricity-and-gas-supply/",
+      "name": "Derived from CEER Benchmarking Report 7.1",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "See CEER report and national source terms."
+    },
+    "renewable_share_gross_electricity_consumption": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=en",
+      "name": "Eurostat nrg_ind_ren",
+      "dataset": null,
+      "latestYear": 2025,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "net_electricity_imports_share": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+      "name": "Eurostat nrg_cb_e",
+      "dataset": null,
+      "latestYear": 2025,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "electricity_use_per_person": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table?lang=en",
+      "name": "Eurostat nrg_cb_e and demo_r_d2jan",
+      "dataset": null,
+      "latestYear": 2025,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "household_electricity_price": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
+      "name": "Eurostat nrg_pc_204",
+      "dataset": null,
+      "latestYear": 2026,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "gdp_per_capita_pps_nuts2": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table?lang=en",
+      "name": "Eurostat nama_10r_2gdp",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "unemployment_rate_nuts2": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/tgs00010/default/table?lang=en",
+      "name": "Eurostat tgs00010",
+      "dataset": null,
+      "latestYear": 2025,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "life_expectancy_at_birth_nuts2": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_mlifexp/default/table?lang=en",
+      "name": "Eurostat demo_r_mlifexp",
+      "dataset": null,
+      "latestYear": 2024,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "at_risk_of_poverty_or_social_exclusion_nuts2": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps11n/default/table?lang=en",
+      "name": "Eurostat ilc_peps11n",
+      "dataset": null,
+      "latestYear": 2025,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "unable_to_keep_home_warm": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes01/default/table?lang=en",
+      "name": "Eurostat ilc_mdes01",
+      "dataset": null,
+      "latestYear": 2025,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "population_nuts2": {
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_d2jan/default/table?lang=en",
+      "name": "Eurostat demo_r_d2jan",
+      "dataset": null,
+      "latestYear": 2025,
+      "licence": "Eurostat reuse policy: https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    },
+    "human_development_index": {
+      "url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv",
+      "name": "UNDP Human Development Reports",
+      "dataset": null,
+      "latestYear": 2023,
+      "licence": "See UNDP Human Development Report data reuse terms."
+    }
+  },
+  "documentation": {
+    "eurostatApi": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-getting-started",
+    "eurostatApiGeoLevel": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-migrating/json",
+    "electricityBalanceDefinitions": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_and_heat_statistics",
+    "renewableGrossConsumption": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Renewable_energy_statistics",
+    "nutsBoundariesLicence": "https://ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units"
+  },
+  "aggregation": {
+    "window": [
+      2019,
+      2025
+    ],
+    "countryMean": "NUTS 2 values are aggregated only for matching years, weighted by demo_r_d2jan population. Population coverage and regional counts are attached in flag. Aggregates use available matched regions only; no absent regional values are imputed.",
+    "electricityUse": "nrg_cb_e FC in GWh multiplied by 1,000,000 and divided by same-year country population summed from NUTS 2.",
+    "netImportsShare": "(nrg_cb_e IMP minus EXP) divided by AFC, multiplied by 100. Negative values are net exports.",
+    "caidi": "Computed in the interface as same-year default SAIDI divided by SAIFI; never stored.",
+    "exceptionalGap": "Computed in the interface as same-year SAIDI including exceptional events minus excluding them; never stored and not interpreted as storm exposure alone."
+  },
+  "limitations": [
+    "CEER source table has 39 countries and 234 rows per each of its six SAIDI/SAIFI variants for 2019–2024; missing values remain null.",
+    "CEER gaps are not filled from a different indicator definition. The 2024 excluding-exceptional series has 28 SAIDI countries and 27 SAIFI countries with a reported value; the including-exceptional series adds only two countries to each.",
+    "National reliability definitions differ by voltage coverage, planned outages, exceptional-event treatment, and measurement methods; see coverage.json and the CEER comparability note.",
+    "GDP and quality-of-life source observations remain NUTS 2. Country-level weighted means are separate comparison rows, not substitutes for regional values.",
+    "HDI is retained for country overview only and is excluded from correlation and model use.",
+    "No population-density, cable-undergrounding, or weather-exposure series has been added; harmonised sources were not verified.",
+    "Some Eurostat regional codes have no matching NUTS 2024 boundary. Their observations remain in the tidy table with a flag and are excluded from maps and country aggregates."
+  ],
+  "hdiRetrievedAt": "2026-11-16T04:12:46.057350+00:00"
+}

@@ -1,0 +1,2817 @@
+[
+  {
+    "entity_id": "AD",
+    "level": "country",
+    "name": "Andorra"
+  },
+  {
+    "entity_id": "AE",
+    "level": "country",
+    "name": "United Arab Emirates"
+  },
+  {
+    "entity_id": "AF",
+    "level": "country",
+    "name": "Afghanistan"
+  },
+  {
+    "entity_id": "AG",
+    "level": "country",
+    "name": "Antigua and Barbuda"
+  },
+  {
+    "entity_id": "AI",
+    "level": "country",
+    "name": "Anguilla"
+  },
+  {
+    "entity_id": "AL",
+    "level": "country",
+    "name": "Albania"
+  },
+  {
+    "entity_id": "AL01",
+    "level": "nuts2",
+    "name": "Veri"
+  },
+  {
+    "entity_id": "AL02",
+    "level": "nuts2",
+    "name": "Qender"
+  },
+  {
+    "entity_id": "AL03",
+    "level": "nuts2",
+    "name": "Jug"
+  },
+  {
+    "entity_id": "AM",
+    "level": "country",
+    "name": "Armenia"
+  },
+  {
+    "entity_id": "AO",
+    "level": "country",
+    "name": "Angola"
+  },
+  {
+    "entity_id": "AQ",
+    "level": "country",
+    "name": "Antarctica"
+  },
+  {
+    "entity_id": "AR",
+    "level": "country",
+    "name": "Argentina"
+  },
+  {
+    "entity_id": "AS",
+    "level": "country",
+    "name": "American Samoa"
+  },
+  {
+    "entity_id": "AT",
+    "level": "country",
+    "name": "Austria"
+  },
+  {
+    "entity_id": "AT11",
+    "level": "nuts2",
+    "name": "Burgenland"
+  },
+  {
+    "entity_id": "AT12",
+    "level": "nuts2",
+    "name": "Niederösterreich"
+  },
+  {
+    "entity_id": "AT13",
+    "level": "nuts2",
+    "name": "Wien"
+  },
+  {
+    "entity_id": "AT21",
+    "level": "nuts2",
+    "name": "Kärnten"
+  },
+  {
+    "entity_id": "AT22",
+    "level": "nuts2",
+    "name": "Steiermark"
+  },
+  {
+    "entity_id": "AT31",
+    "level": "nuts2",
+    "name": "Oberösterreich"
+  },
+  {
+    "entity_id": "AT32",
+    "level": "nuts2",
+    "name": "Salzburg"
+  },
+  {
+    "entity_id": "AT33",
+    "level": "nuts2",
+    "name": "Tirol"
+  },
+  {
+    "entity_id": "AT34",
+    "level": "nuts2",
+    "name": "Vorarlberg"
+  },
+  {
+    "entity_id": "AU",
+    "level": "country",
+    "name": "Australia"
+  },
+  {
+    "entity_id": "AW",
+    "level": "country",
+    "name": "Aruba"
+  },
+  {
+    "entity_id": "AZ",
+    "level": "country",
+    "name": "Azerbaijan"
+  },
+  {
+    "entity_id": "BA",
+    "level": "country",
+    "name": "Bosnia and Herzegovina"
+  },
+  {
+    "entity_id": "BA01",
+    "level": "nuts2",
+    "name": "Federacija Bosne i Hercegovine"
+  },
+  {
+    "entity_id": "BA02",
+    "level": "nuts2",
+    "name": "Republika Srpska"
+  },
+  {
+    "entity_id": "BA03",
+    "level": "nuts2",
+    "name": "Brčko District BiH"
+  },
+  {
+    "entity_id": "BB",
+    "level": "country",
+    "name": "Barbados"
+  },
+  {
+    "entity_id": "BD",
+    "level": "country",
+    "name": "Bangladesh"
+  },
+  {
+    "entity_id": "BE",
+    "level": "country",
+    "name": "Belgium"
+  },
+  {
+    "entity_id": "BE10",
+    "level": "nuts2",
+    "name": "Région de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest"
+  },
+  {
+    "entity_id": "BE21",
+    "level": "nuts2",
+    "name": "Prov. Antwerpen"
+  },
+  {
+    "entity_id": "BE22",
+    "level": "nuts2",
+    "name": "Prov. Limburg (BE)"
+  },
+  {
+    "entity_id": "BE23",
+    "level": "nuts2",
+    "name": "Prov. Oost-Vlaanderen"
+  },
+  {
+    "entity_id": "BE24",
+    "level": "nuts2",
+    "name": "Prov. Vlaams-Brabant"
+  },
+  {
+    "entity_id": "BE25",
+    "level": "nuts2",
+    "name": "Prov. West-Vlaanderen"
+  },
+  {
+    "entity_id": "BE31",
+    "level": "nuts2",
+    "name": "Prov. Brabant wallon"
+  },
+  {
+    "entity_id": "BE32",
+    "level": "nuts2",
+    "name": "Prov. Hainaut"
+  },
+  {
+    "entity_id": "BE33",
+    "level": "nuts2",
+    "name": "Prov. Liège"
+  },
+  {
+    "entity_id": "BE34",
+    "level": "nuts2",
+    "name": "Prov. Luxembourg (BE)"
+  },
+  {
+    "entity_id": "BE35",
+    "level": "nuts2",
+    "name": "Prov. Namur"
+  },
+  {
+    "entity_id": "BF",
+    "level": "country",
+    "name": "Burkina Faso"
+  },
+  {
+    "entity_id": "BG",
+    "level": "country",
+    "name": "Bulgaria"
+  },
+  {
+    "entity_id": "BG31",
+    "level": "nuts2",
+    "name": "Severozapaden"
+  },
+  {
+    "entity_id": "BG32",
+    "level": "nuts2",
+    "name": "Severen tsentralen"
+  },
+  {
+    "entity_id": "BG33",
+    "level": "nuts2",
+    "name": "Severoiztochen"
+  },
+  {
+    "entity_id": "BG34",
+    "level": "nuts2",
+    "name": "Yugoiztochen"
+  },
+  {
+    "entity_id": "BG41",
+    "level": "nuts2",
+    "name": "Yugozapaden"
+  },
+  {
+    "entity_id": "BG42",
+    "level": "nuts2",
+    "name": "Yuzhen tsentralen"
+  },
+  {
+    "entity_id": "BH",
+    "level": "country",
+    "name": "Bahrain"
+  },
+  {
+    "entity_id": "BI",
+    "level": "country",
+    "name": "Burundi"
+  },
+  {
+    "entity_id": "BJ",
+    "level": "country",
+    "name": "Benin"
+  },
+  {
+    "entity_id": "BL",
+    "level": "country",
+    "name": "Saint Barthélemy"
+  },
+  {
+    "entity_id": "BM",
+    "level": "country",
+    "name": "Bermuda"
+  },
+  {
+    "entity_id": "BN",
+    "level": "country",
+    "name": "Brunei"
+  },
+  {
+    "entity_id": "BO",
+    "level": "country",
+    "name": "Bolivia"
+  },
+  {
+    "entity_id": "BQ",
+    "level": "country",
+    "name": "Bonaire, Sint Eustatius and Saba"
+  },
+  {
+    "entity_id": "BR",
+    "level": "country",
+    "name": "Brazil"
+  },
+  {
+    "entity_id": "BS",
+    "level": "country",
+    "name": "Bahamas"
+  },
+  {
+    "entity_id": "BT",
+    "level": "country",
+    "name": "Bhutan"
+  },
+  {
+    "entity_id": "BV",
+    "level": "country",
+    "name": "Bouvet Island"
+  },
+  {
+    "entity_id": "BW",
+    "level": "country",
+    "name": "Botswana"
+  },
+  {
+    "entity_id": "BY",
+    "level": "country",
+    "name": "Belarus"
+  },
+  {
+    "entity_id": "BZ",
+    "level": "country",
+    "name": "Belize"
+  },
+  {
+    "entity_id": "CA",
+    "level": "country",
+    "name": "Canada"
+  },
+  {
+    "entity_id": "CC",
+    "level": "country",
+    "name": "Cocos (Keeling) Islands"
+  },
+  {
+    "entity_id": "CD",
+    "level": "country",
+    "name": "Democratic Republic of The Congo"
+  },
+  {
+    "entity_id": "CF",
+    "level": "country",
+    "name": "Central African Republic"
+  },
+  {
+    "entity_id": "CG",
+    "level": "country",
+    "name": "Congo"
+  },
+  {
+    "entity_id": "CH",
+    "level": "country",
+    "name": "Switzerland"
+  },
+  {
+    "entity_id": "CH01",
+    "level": "nuts2",
+    "name": "Région lémanique"
+  },
+  {
+    "entity_id": "CH02",
+    "level": "nuts2",
+    "name": "Espace Mittelland"
+  },
+  {
+    "entity_id": "CH03",
+    "level": "nuts2",
+    "name": "Nordwestschweiz"
+  },
+  {
+    "entity_id": "CH04",
+    "level": "nuts2",
+    "name": "Zürich"
+  },
+  {
+    "entity_id": "CH05",
+    "level": "nuts2",
+    "name": "Ostschweiz"
+  },
+  {
+    "entity_id": "CH06",
+    "level": "nuts2",
+    "name": "Zentralschweiz"
+  },
+  {
+    "entity_id": "CH07",
+    "level": "nuts2",
+    "name": "Ticino"
+  },
+  {
+    "entity_id": "CI",
+    "level": "country",
+    "name": "Côte D’Ivoire"
+  },
+  {
+    "entity_id": "CK",
+    "level": "country",
+    "name": "Cook Islands"
+  },
+  {
+    "entity_id": "CL",
+    "level": "country",
+    "name": "Chile"
+  },
+  {
+    "entity_id": "CM",
+    "level": "country",
+    "name": "Cameroon"
+  },
+  {
+    "entity_id": "CN",
+    "level": "country",
+    "name": "China"
+  },
+  {
+    "entity_id": "CO",
+    "level": "country",
+    "name": "Colombia"
+  },
+  {
+    "entity_id": "CP",
+    "level": "country",
+    "name": "Clipperton Island"
+  },
+  {
+    "entity_id": "CR",
+    "level": "country",
+    "name": "Costa Rica"
+  },
+  {
+    "entity_id": "CU",
+    "level": "country",
+    "name": "Cuba"
+  },
+  {
+    "entity_id": "CV",
+    "level": "country",
+    "name": "Cape Verde"
+  },
+  {
+    "entity_id": "CW",
+    "level": "country",
+    "name": "Curaçao"
+  },
+  {
+    "entity_id": "CX",
+    "level": "country",
+    "name": "Christmas Island"
+  },
+  {
+    "entity_id": "CY",
+    "level": "country",
+    "name": "Cyprus"
+  },
+  {
+    "entity_id": "CY00",
+    "level": "nuts2",
+    "name": "Kýpros"
+  },
+  {
+    "entity_id": "CZ",
+    "level": "country",
+    "name": "Czechia"
+  },
+  {
+    "entity_id": "CZ01",
+    "level": "nuts2",
+    "name": "Praha"
+  },
+  {
+    "entity_id": "CZ02",
+    "level": "nuts2",
+    "name": "Střední Čechy"
+  },
+  {
+    "entity_id": "CZ03",
+    "level": "nuts2",
+    "name": "Jihozápad"
+  },
+  {
+    "entity_id": "CZ04",
+    "level": "nuts2",
+    "name": "Severozápad"
+  },
+  {
+    "entity_id": "CZ05",
+    "level": "nuts2",
+    "name": "Severovýchod"
+  },
+  {
+    "entity_id": "CZ06",
+    "level": "nuts2",
+    "name": "Jihovýchod"
+  },
+  {
+    "entity_id": "CZ07",
+    "level": "nuts2",
+    "name": "Střední Morava"
+  },
+  {
+    "entity_id": "CZ08",
+    "level": "nuts2",
+    "name": "Moravskoslezsko"
+  },
+  {
+    "entity_id": "DE",
+    "level": "country",
+    "name": "Germany"
+  },
+  {
+    "entity_id": "DE11",
+    "level": "nuts2",
+    "name": "Stuttgart"
+  },
+  {
+    "entity_id": "DE12",
+    "level": "nuts2",
+    "name": "Karlsruhe"
+  },
+  {
+    "entity_id": "DE13",
+    "level": "nuts2",
+    "name": "Freiburg"
+  },
+  {
+    "entity_id": "DE14",
+    "level": "nuts2",
+    "name": "Tübingen"
+  },
+  {
+    "entity_id": "DE21",
+    "level": "nuts2",
+    "name": "Oberbayern"
+  },
+  {
+    "entity_id": "DE22",
+    "level": "nuts2",
+    "name": "Niederbayern"
+  },
+  {
+    "entity_id": "DE23",
+    "level": "nuts2",
+    "name": "Oberpfalz"
+  },
+  {
+    "entity_id": "DE24",
+    "level": "nuts2",
+    "name": "Oberfranken"
+  },
+  {
+    "entity_id": "DE25",
+    "level": "nuts2",
+    "name": "Mittelfranken"
+  },
+  {
+    "entity_id": "DE26",
+    "level": "nuts2",
+    "name": "Unterfranken"
+  },
+  {
+    "entity_id": "DE27",
+    "level": "nuts2",
+    "name": "Schwaben"
+  },
+  {
+    "entity_id": "DE30",
+    "level": "nuts2",
+    "name": "Berlin"
+  },
+  {
+    "entity_id": "DE40",
+    "level": "nuts2",
+    "name": "Brandenburg"
+  },
+  {
+    "entity_id": "DE50",
+    "level": "nuts2",
+    "name": "Bremen"
+  },
+  {
+    "entity_id": "DE60",
+    "level": "nuts2",
+    "name": "Hamburg"
+  },
+  {
+    "entity_id": "DE71",
+    "level": "nuts2",
+    "name": "Darmstadt"
+  },
+  {
+    "entity_id": "DE72",
+    "level": "nuts2",
+    "name": "Gießen"
+  },
+  {
+    "entity_id": "DE73",
+    "level": "nuts2",
+    "name": "Kassel"
+  },
+  {
+    "entity_id": "DE80",
+    "level": "nuts2",
+    "name": "Mecklenburg-Vorpommern"
+  },
+  {
+    "entity_id": "DE91",
+    "level": "nuts2",
+    "name": "Braunschweig"
+  },
+  {
+    "entity_id": "DE92",
+    "level": "nuts2",
+    "name": "Hannover"
+  },
+  {
+    "entity_id": "DE93",
+    "level": "nuts2",
+    "name": "Lüneburg"
+  },
+  {
+    "entity_id": "DE94",
+    "level": "nuts2",
+    "name": "Weser-Ems"
+  },
+  {
+    "entity_id": "DEA1",
+    "level": "nuts2",
+    "name": "Düsseldorf"
+  },
+  {
+    "entity_id": "DEA2",
+    "level": "nuts2",
+    "name": "Köln"
+  },
+  {
+    "entity_id": "DEA3",
+    "level": "nuts2",
+    "name": "Münster"
+  },
+  {
+    "entity_id": "DEA4",
+    "level": "nuts2",
+    "name": "Detmold"
+  },
+  {
+    "entity_id": "DEA5",
+    "level": "nuts2",
+    "name": "Arnsberg"
+  },
+  {
+    "entity_id": "DEB1",
+    "level": "nuts2",
+    "name": "Koblenz"
+  },
+  {
+    "entity_id": "DEB2",
+    "level": "nuts2",
+    "name": "Trier"
+  },
+  {
+    "entity_id": "DEB3",
+    "level": "nuts2",
+    "name": "Rheinhessen-Pfalz"
+  },
+  {
+    "entity_id": "DEC0",
+    "level": "nuts2",
+    "name": "Saarland"
+  },
+  {
+    "entity_id": "DED2",
+    "level": "nuts2",
+    "name": "Dresden"
+  },
+  {
+    "entity_id": "DED4",
+    "level": "nuts2",
+    "name": "Chemnitz"
+  },
+  {
+    "entity_id": "DED5",
+    "level": "nuts2",
+    "name": "Leipzig"
+  },
+  {
+    "entity_id": "DEE0",
+    "level": "nuts2",
+    "name": "Sachsen-Anhalt"
+  },
+  {
+    "entity_id": "DEF0",
+    "level": "nuts2",
+    "name": "Schleswig-Holstein"
+  },
+  {
+    "entity_id": "DEG0",
+    "level": "nuts2",
+    "name": "Thüringen"
+  },
+  {
+    "entity_id": "DJ",
+    "level": "country",
+    "name": "Djibouti"
+  },
+  {
+    "entity_id": "DK",
+    "level": "country",
+    "name": "Denmark"
+  },
+  {
+    "entity_id": "DK01",
+    "level": "nuts2",
+    "name": "Hovedstaden"
+  },
+  {
+    "entity_id": "DK02",
+    "level": "nuts2",
+    "name": "Sjælland"
+  },
+  {
+    "entity_id": "DK03",
+    "level": "nuts2",
+    "name": "Syddanmark"
+  },
+  {
+    "entity_id": "DK04",
+    "level": "nuts2",
+    "name": "Midtjylland"
+  },
+  {
+    "entity_id": "DK05",
+    "level": "nuts2",
+    "name": "Nordjylland"
+  },
+  {
+    "entity_id": "DM",
+    "level": "country",
+    "name": "Dominica"
+  },
+  {
+    "entity_id": "DO",
+    "level": "country",
+    "name": "Dominican Republic"
+  },
+  {
+    "entity_id": "DZ",
+    "level": "country",
+    "name": "Algeria"
+  },
+  {
+    "entity_id": "EC",
+    "level": "country",
+    "name": "Ecuador"
+  },
+  {
+    "entity_id": "EE",
+    "level": "country",
+    "name": "Estonia"
+  },
+  {
+    "entity_id": "EE00",
+    "level": "nuts2",
+    "name": "Eesti"
+  },
+  {
+    "entity_id": "EG",
+    "level": "country",
+    "name": "Egypt"
+  },
+  {
+    "entity_id": "EH",
+    "level": "country",
+    "name": "Western Sahara"
+  },
+  {
+    "entity_id": "EL",
+    "level": "country",
+    "name": "Greece"
+  },
+  {
+    "entity_id": "EL30",
+    "level": "nuts2",
+    "name": "Attiki"
+  },
+  {
+    "entity_id": "EL41",
+    "level": "nuts2",
+    "name": "Voreio Aigaio"
+  },
+  {
+    "entity_id": "EL42",
+    "level": "nuts2",
+    "name": "Notio Aigaio"
+  },
+  {
+    "entity_id": "EL43",
+    "level": "nuts2",
+    "name": "Kriti"
+  },
+  {
+    "entity_id": "EL51",
+    "level": "nuts2",
+    "name": "Anatoliki Makedonia, Thraki"
+  },
+  {
+    "entity_id": "EL52",
+    "level": "nuts2",
+    "name": "Kentriki Makedonia"
+  },
+  {
+    "entity_id": "EL53",
+    "level": "nuts2",
+    "name": "Dytiki Makedonia"
+  },
+  {
+    "entity_id": "EL54",
+    "level": "nuts2",
+    "name": "Ipeiros"
+  },
+  {
+    "entity_id": "EL61",
+    "level": "nuts2",
+    "name": "Thessalia"
+  },
+  {
+    "entity_id": "EL62",
+    "level": "nuts2",
+    "name": "Ionia Nisia"
+  },
+  {
+    "entity_id": "EL63",
+    "level": "nuts2",
+    "name": "Dytiki Elláda"
+  },
+  {
+    "entity_id": "EL64",
+    "level": "nuts2",
+    "name": "Sterea Elláda"
+  },
+  {
+    "entity_id": "EL65",
+    "level": "nuts2",
+    "name": "Peloponnisos"
+  },
+  {
+    "entity_id": "ER",
+    "level": "country",
+    "name": "Eritrea"
+  },
+  {
+    "entity_id": "ES",
+    "level": "country",
+    "name": "Spain"
+  },
+  {
+    "entity_id": "ES11",
+    "level": "nuts2",
+    "name": "Galicia"
+  },
+  {
+    "entity_id": "ES12",
+    "level": "nuts2",
+    "name": "Principado de Asturias"
+  },
+  {
+    "entity_id": "ES13",
+    "level": "nuts2",
+    "name": "Cantabria"
+  },
+  {
+    "entity_id": "ES21",
+    "level": "nuts2",
+    "name": "País Vasco"
+  },
+  {
+    "entity_id": "ES22",
+    "level": "nuts2",
+    "name": "Comunidad Foral de Navarra"
+  },
+  {
+    "entity_id": "ES23",
+    "level": "nuts2",
+    "name": "La Rioja"
+  },
+  {
+    "entity_id": "ES24",
+    "level": "nuts2",
+    "name": "Aragón"
+  },
+  {
+    "entity_id": "ES30",
+    "level": "nuts2",
+    "name": "Comunidad de Madrid"
+  },
+  {
+    "entity_id": "ES41",
+    "level": "nuts2",
+    "name": "Castilla y León"
+  },
+  {
+    "entity_id": "ES42",
+    "level": "nuts2",
+    "name": "Castilla-La Mancha"
+  },
+  {
+    "entity_id": "ES43",
+    "level": "nuts2",
+    "name": "Extremadura"
+  },
+  {
+    "entity_id": "ES51",
+    "level": "nuts2",
+    "name": "Cataluña"
+  },
+  {
+    "entity_id": "ES52",
+    "level": "nuts2",
+    "name": "Comunitat Valenciana "
+  },
+  {
+    "entity_id": "ES53",
+    "level": "nuts2",
+    "name": "Illes Balears"
+  },
+  {
+    "entity_id": "ES61",
+    "level": "nuts2",
+    "name": "Andalucía"
+  },
+  {
+    "entity_id": "ES62",
+    "level": "nuts2",
+    "name": "Región de Murcia"
+  },
+  {
+    "entity_id": "ES63",
+    "level": "nuts2",
+    "name": "Ciudad de Ceuta"
+  },
+  {
+    "entity_id": "ES64",
+    "level": "nuts2",
+    "name": "Ciudad de Melilla"
+  },
+  {
+    "entity_id": "ES70",
+    "level": "nuts2",
+    "name": "Canarias"
+  },
+  {
+    "entity_id": "ET",
+    "level": "country",
+    "name": "Ethiopia"
+  },
+  {
+    "entity_id": "FI",
+    "level": "country",
+    "name": "Finland"
+  },
+  {
+    "entity_id": "FI19",
+    "level": "nuts2",
+    "name": "Länsi-Suomi"
+  },
+  {
+    "entity_id": "FI1B",
+    "level": "nuts2",
+    "name": "Helsinki-Uusimaa"
+  },
+  {
+    "entity_id": "FI1C",
+    "level": "nuts2",
+    "name": "Etelä-Suomi"
+  },
+  {
+    "entity_id": "FI1D",
+    "level": "nuts2",
+    "name": "Pohjois- ja Itä-Suomi"
+  },
+  {
+    "entity_id": "FI20",
+    "level": "nuts2",
+    "name": "Åland"
+  },
+  {
+    "entity_id": "FJ",
+    "level": "country",
+    "name": "Fiji"
+  },
+  {
+    "entity_id": "FK",
+    "level": "country",
+    "name": "Falkland Islands"
+  },
+  {
+    "entity_id": "FM",
+    "level": "country",
+    "name": "Micronesia"
+  },
+  {
+    "entity_id": "FO",
+    "level": "country",
+    "name": "Faroes"
+  },
+  {
+    "entity_id": "FR",
+    "level": "country",
+    "name": "France"
+  },
+  {
+    "entity_id": "FR10",
+    "level": "nuts2",
+    "name": "Ile-de-France"
+  },
+  {
+    "entity_id": "FRB0",
+    "level": "nuts2",
+    "name": "Centre — Val de Loire"
+  },
+  {
+    "entity_id": "FRC1",
+    "level": "nuts2",
+    "name": "Bourgogne"
+  },
+  {
+    "entity_id": "FRC2",
+    "level": "nuts2",
+    "name": "Franche-Comté"
+  },
+  {
+    "entity_id": "FRD1",
+    "level": "nuts2",
+    "name": "Basse-Normandie "
+  },
+  {
+    "entity_id": "FRD2",
+    "level": "nuts2",
+    "name": "Haute-Normandie "
+  },
+  {
+    "entity_id": "FRE1",
+    "level": "nuts2",
+    "name": "Nord-Pas de Calais"
+  },
+  {
+    "entity_id": "FRE2",
+    "level": "nuts2",
+    "name": "Picardie"
+  },
+  {
+    "entity_id": "FRF1",
+    "level": "nuts2",
+    "name": "Alsace"
+  },
+  {
+    "entity_id": "FRF2",
+    "level": "nuts2",
+    "name": "Champagne-Ardenne"
+  },
+  {
+    "entity_id": "FRF3",
+    "level": "nuts2",
+    "name": "Lorraine"
+  },
+  {
+    "entity_id": "FRG0",
+    "level": "nuts2",
+    "name": "Pays de la Loire"
+  },
+  {
+    "entity_id": "FRH0",
+    "level": "nuts2",
+    "name": "Bretagne"
+  },
+  {
+    "entity_id": "FRI1",
+    "level": "nuts2",
+    "name": "Aquitaine"
+  },
+  {
+    "entity_id": "FRI2",
+    "level": "nuts2",
+    "name": "Limousin"
+  },
+  {
+    "entity_id": "FRI3",
+    "level": "nuts2",
+    "name": "Poitou-Charentes"
+  },
+  {
+    "entity_id": "FRJ1",
+    "level": "nuts2",
+    "name": "Languedoc-Roussillon"
+  },
+  {
+    "entity_id": "FRJ2",
+    "level": "nuts2",
+    "name": "Midi-Pyrénées"
+  },
+  {
+    "entity_id": "FRK1",
+    "level": "nuts2",
+    "name": "Auvergne"
+  },
+  {
+    "entity_id": "FRK2",
+    "level": "nuts2",
+    "name": "Rhône-Alpes"
+  },
+  {
+    "entity_id": "FRL0",
+    "level": "nuts2",
+    "name": "Provence-Alpes-Côte d’Azur"
+  },
+  {
+    "entity_id": "FRM0",
+    "level": "nuts2",
+    "name": "Corse"
+  },
+  {
+    "entity_id": "FRY1",
+    "level": "nuts2",
+    "name": "Guadeloupe"
+  },
+  {
+    "entity_id": "FRY2",
+    "level": "nuts2",
+    "name": "Martinique "
+  },
+  {
+    "entity_id": "FRY3",
+    "level": "nuts2",
+    "name": "Guyane"
+  },
+  {
+    "entity_id": "FRY4",
+    "level": "nuts2",
+    "name": "La Réunion "
+  },
+  {
+    "entity_id": "FRY5",
+    "level": "nuts2",
+    "name": "Mayotte"
+  },
+  {
+    "entity_id": "GA",
+    "level": "country",
+    "name": "Gabon"
+  },
+  {
+    "entity_id": "GD",
+    "level": "country",
+    "name": "Grenada"
+  },
+  {
+    "entity_id": "GE",
+    "level": "country",
+    "name": "Georgia"
+  },
+  {
+    "entity_id": "GG",
+    "level": "country",
+    "name": "Guernsey"
+  },
+  {
+    "entity_id": "GH",
+    "level": "country",
+    "name": "Ghana"
+  },
+  {
+    "entity_id": "GI",
+    "level": "country",
+    "name": "Gibraltar"
+  },
+  {
+    "entity_id": "GL",
+    "level": "country",
+    "name": "Greenland"
+  },
+  {
+    "entity_id": "GM",
+    "level": "country",
+    "name": "Gambia"
+  },
+  {
+    "entity_id": "GN",
+    "level": "country",
+    "name": "Guinea"
+  },
+  {
+    "entity_id": "GQ",
+    "level": "country",
+    "name": "Equatorial Guinea"
+  },
+  {
+    "entity_id": "GS",
+    "level": "country",
+    "name": "South Georgia and The South Sandwich Islands"
+  },
+  {
+    "entity_id": "GT",
+    "level": "country",
+    "name": "Guatemala"
+  },
+  {
+    "entity_id": "GU",
+    "level": "country",
+    "name": "Guam"
+  },
+  {
+    "entity_id": "GW",
+    "level": "country",
+    "name": "Guinea-Bissau"
+  },
+  {
+    "entity_id": "GY",
+    "level": "country",
+    "name": "Guyana"
+  },
+  {
+    "entity_id": "HK",
+    "level": "country",
+    "name": "Hong Kong"
+  },
+  {
+    "entity_id": "HM",
+    "level": "country",
+    "name": "Heard Island and Mcdonald Islands"
+  },
+  {
+    "entity_id": "HN",
+    "level": "country",
+    "name": "Honduras"
+  },
+  {
+    "entity_id": "HR",
+    "level": "country",
+    "name": "Croatia"
+  },
+  {
+    "entity_id": "HR02",
+    "level": "nuts2",
+    "name": "Panonska Hrvatska"
+  },
+  {
+    "entity_id": "HR03",
+    "level": "nuts2",
+    "name": "Jadranska Hrvatska"
+  },
+  {
+    "entity_id": "HR05",
+    "level": "nuts2",
+    "name": "Grad Zagreb"
+  },
+  {
+    "entity_id": "HR06",
+    "level": "nuts2",
+    "name": "Sjeverna Hrvatska"
+  },
+  {
+    "entity_id": "HT",
+    "level": "country",
+    "name": "Haiti"
+  },
+  {
+    "entity_id": "HU",
+    "level": "country",
+    "name": "Hungary"
+  },
+  {
+    "entity_id": "HU11",
+    "level": "nuts2",
+    "name": "Budapest"
+  },
+  {
+    "entity_id": "HU12",
+    "level": "nuts2",
+    "name": "Pest"
+  },
+  {
+    "entity_id": "HU21",
+    "level": "nuts2",
+    "name": "Közép-Dunántúl"
+  },
+  {
+    "entity_id": "HU22",
+    "level": "nuts2",
+    "name": "Nyugat-Dunántúl"
+  },
+  {
+    "entity_id": "HU23",
+    "level": "nuts2",
+    "name": "Dél-Dunántúl"
+  },
+  {
+    "entity_id": "HU31",
+    "level": "nuts2",
+    "name": "Észak-Magyarország"
+  },
+  {
+    "entity_id": "HU32",
+    "level": "nuts2",
+    "name": "Észak-Alföld"
+  },
+  {
+    "entity_id": "HU33",
+    "level": "nuts2",
+    "name": "Dél-Alföld"
+  },
+  {
+    "entity_id": "ID",
+    "level": "country",
+    "name": "Indonesia"
+  },
+  {
+    "entity_id": "IE",
+    "level": "country",
+    "name": "Ireland"
+  },
+  {
+    "entity_id": "IE04",
+    "level": "nuts2",
+    "name": "Northern and Western"
+  },
+  {
+    "entity_id": "IE05",
+    "level": "nuts2",
+    "name": "Southern"
+  },
+  {
+    "entity_id": "IE06",
+    "level": "nuts2",
+    "name": "Eastern and Midland"
+  },
+  {
+    "entity_id": "IL",
+    "level": "country",
+    "name": "Israel"
+  },
+  {
+    "entity_id": "IM",
+    "level": "country",
+    "name": "Isle of Man"
+  },
+  {
+    "entity_id": "IN",
+    "level": "country",
+    "name": "India"
+  },
+  {
+    "entity_id": "IQ",
+    "level": "country",
+    "name": "Iraq"
+  },
+  {
+    "entity_id": "IR",
+    "level": "country",
+    "name": "Iran"
+  },
+  {
+    "entity_id": "IS",
+    "level": "country",
+    "name": "Iceland"
+  },
+  {
+    "entity_id": "IS00",
+    "level": "nuts2",
+    "name": "Ísland"
+  },
+  {
+    "entity_id": "IT",
+    "level": "country",
+    "name": "Italy"
+  },
+  {
+    "entity_id": "ITC1",
+    "level": "nuts2",
+    "name": "Piemonte"
+  },
+  {
+    "entity_id": "ITC2",
+    "level": "nuts2",
+    "name": "Valle d’Aosta/Vallée d’Aoste"
+  },
+  {
+    "entity_id": "ITC3",
+    "level": "nuts2",
+    "name": "Liguria"
+  },
+  {
+    "entity_id": "ITC4",
+    "level": "nuts2",
+    "name": "Lombardia"
+  },
+  {
+    "entity_id": "ITF1",
+    "level": "nuts2",
+    "name": "Abruzzo"
+  },
+  {
+    "entity_id": "ITF2",
+    "level": "nuts2",
+    "name": "Molise"
+  },
+  {
+    "entity_id": "ITF3",
+    "level": "nuts2",
+    "name": "Campania"
+  },
+  {
+    "entity_id": "ITF4",
+    "level": "nuts2",
+    "name": "Puglia"
+  },
+  {
+    "entity_id": "ITF5",
+    "level": "nuts2",
+    "name": "Basilicata"
+  },
+  {
+    "entity_id": "ITF6",
+    "level": "nuts2",
+    "name": "Calabria"
+  },
+  {
+    "entity_id": "ITG1",
+    "level": "nuts2",
+    "name": "Sicilia"
+  },
+  {
+    "entity_id": "ITG2",
+    "level": "nuts2",
+    "name": "Sardegna"
+  },
+  {
+    "entity_id": "ITH1",
+    "level": "nuts2",
+    "name": "Provincia Autonoma di Bolzano/Bozen"
+  },
+  {
+    "entity_id": "ITH2",
+    "level": "nuts2",
+    "name": "Provincia Autonoma di Trento"
+  },
+  {
+    "entity_id": "ITH3",
+    "level": "nuts2",
+    "name": "Veneto"
+  },
+  {
+    "entity_id": "ITH4",
+    "level": "nuts2",
+    "name": "Friuli-Venezia Giulia"
+  },
+  {
+    "entity_id": "ITH5",
+    "level": "nuts2",
+    "name": "Emilia-Romagna"
+  },
+  {
+    "entity_id": "ITI1",
+    "level": "nuts2",
+    "name": "Toscana"
+  },
+  {
+    "entity_id": "ITI2",
+    "level": "nuts2",
+    "name": "Umbria"
+  },
+  {
+    "entity_id": "ITI3",
+    "level": "nuts2",
+    "name": "Marche"
+  },
+  {
+    "entity_id": "ITI4",
+    "level": "nuts2",
+    "name": "Lazio"
+  },
+  {
+    "entity_id": "JE",
+    "level": "country",
+    "name": "Jersey"
+  },
+  {
+    "entity_id": "JM",
+    "level": "country",
+    "name": "Jamaica"
+  },
+  {
+    "entity_id": "JO",
+    "level": "country",
+    "name": "Jordan"
+  },
+  {
+    "entity_id": "JP",
+    "level": "country",
+    "name": "Japan"
+  },
+  {
+    "entity_id": "KE",
+    "level": "country",
+    "name": "Kenya"
+  },
+  {
+    "entity_id": "KG",
+    "level": "country",
+    "name": "Kyrgyzstan"
+  },
+  {
+    "entity_id": "KH",
+    "level": "country",
+    "name": "Cambodia"
+  },
+  {
+    "entity_id": "KI",
+    "level": "country",
+    "name": "Kiribati"
+  },
+  {
+    "entity_id": "KM",
+    "level": "country",
+    "name": "Comoros"
+  },
+  {
+    "entity_id": "KN",
+    "level": "country",
+    "name": "Saint Kitts and Nevis"
+  },
+  {
+    "entity_id": "KP",
+    "level": "country",
+    "name": "North Korea"
+  },
+  {
+    "entity_id": "KR",
+    "level": "country",
+    "name": "South Korea"
+  },
+  {
+    "entity_id": "KS",
+    "level": "country",
+    "name": "Kosovo"
+  },
+  {
+    "entity_id": "KW",
+    "level": "country",
+    "name": "Kuwait"
+  },
+  {
+    "entity_id": "KY",
+    "level": "country",
+    "name": "Cayman Islands"
+  },
+  {
+    "entity_id": "KZ",
+    "level": "country",
+    "name": "Kazakhstan"
+  },
+  {
+    "entity_id": "LA",
+    "level": "country",
+    "name": "Laos"
+  },
+  {
+    "entity_id": "LB",
+    "level": "country",
+    "name": "Lebanon"
+  },
+  {
+    "entity_id": "LC",
+    "level": "country",
+    "name": "Saint Lucia"
+  },
+  {
+    "entity_id": "LI",
+    "level": "country",
+    "name": "Liechtenstein"
+  },
+  {
+    "entity_id": "LI00",
+    "level": "nuts2",
+    "name": "Liechtenstein"
+  },
+  {
+    "entity_id": "LK",
+    "level": "country",
+    "name": "Sri Lanka"
+  },
+  {
+    "entity_id": "LR",
+    "level": "country",
+    "name": "Liberia"
+  },
+  {
+    "entity_id": "LS",
+    "level": "country",
+    "name": "Lesotho"
+  },
+  {
+    "entity_id": "LT",
+    "level": "country",
+    "name": "Lithuania"
+  },
+  {
+    "entity_id": "LT01",
+    "level": "nuts2",
+    "name": "Sostinės regionas"
+  },
+  {
+    "entity_id": "LT02",
+    "level": "nuts2",
+    "name": "Vidurio ir vakarų Lietuvos regionas "
+  },
+  {
+    "entity_id": "LU",
+    "level": "country",
+    "name": "Luxembourg"
+  },
+  {
+    "entity_id": "LU00",
+    "level": "nuts2",
+    "name": "Luxembourg"
+  },
+  {
+    "entity_id": "LV",
+    "level": "country",
+    "name": "Latvia"
+  },
+  {
+    "entity_id": "LV00",
+    "level": "nuts2",
+    "name": "Latvija"
+  },
+  {
+    "entity_id": "LY",
+    "level": "country",
+    "name": "Libya"
+  },
+  {
+    "entity_id": "MA",
+    "level": "country",
+    "name": "Morocco"
+  },
+  {
+    "entity_id": "MC",
+    "level": "country",
+    "name": "Monaco"
+  },
+  {
+    "entity_id": "MD",
+    "level": "country",
+    "name": "Moldova"
+  },
+  {
+    "entity_id": "ME",
+    "level": "country",
+    "name": "Montenegro"
+  },
+  {
+    "entity_id": "ME00",
+    "level": "nuts2",
+    "name": "Crna Gora"
+  },
+  {
+    "entity_id": "MG",
+    "level": "country",
+    "name": "Madagascar"
+  },
+  {
+    "entity_id": "MH",
+    "level": "country",
+    "name": "Marshall Islands"
+  },
+  {
+    "entity_id": "MK",
+    "level": "country",
+    "name": "North Macedonia"
+  },
+  {
+    "entity_id": "MK00",
+    "level": "nuts2",
+    "name": "Severna Makedonija "
+  },
+  {
+    "entity_id": "ML",
+    "level": "country",
+    "name": "Mali"
+  },
+  {
+    "entity_id": "MM",
+    "level": "country",
+    "name": "Myanmar/Burma"
+  },
+  {
+    "entity_id": "MN",
+    "level": "country",
+    "name": "Mongolia"
+  },
+  {
+    "entity_id": "MO",
+    "level": "country",
+    "name": "Macau"
+  },
+  {
+    "entity_id": "MP",
+    "level": "country",
+    "name": "Northern Mariana Islands"
+  },
+  {
+    "entity_id": "MR",
+    "level": "country",
+    "name": "Mauritania"
+  },
+  {
+    "entity_id": "MS",
+    "level": "country",
+    "name": "Montserrat"
+  },
+  {
+    "entity_id": "MT",
+    "level": "country",
+    "name": "Malta"
+  },
+  {
+    "entity_id": "MT00",
+    "level": "nuts2",
+    "name": "Malta"
+  },
+  {
+    "entity_id": "MU",
+    "level": "country",
+    "name": "Mauritius"
+  },
+  {
+    "entity_id": "MV",
+    "level": "country",
+    "name": "Maldives"
+  },
+  {
+    "entity_id": "MW",
+    "level": "country",
+    "name": "Malawi"
+  },
+  {
+    "entity_id": "MX",
+    "level": "country",
+    "name": "Mexico"
+  },
+  {
+    "entity_id": "MY",
+    "level": "country",
+    "name": "Malaysia"
+  },
+  {
+    "entity_id": "MZ",
+    "level": "country",
+    "name": "Mozambique"
+  },
+  {
+    "entity_id": "NA",
+    "level": "country",
+    "name": "Namibia"
+  },
+  {
+    "entity_id": "NC",
+    "level": "country",
+    "name": "New Caledonia"
+  },
+  {
+    "entity_id": "NE",
+    "level": "country",
+    "name": "Niger"
+  },
+  {
+    "entity_id": "NF",
+    "level": "country",
+    "name": "Norfolk Island"
+  },
+  {
+    "entity_id": "NG",
+    "level": "country",
+    "name": "Nigeria"
+  },
+  {
+    "entity_id": "NI",
+    "level": "country",
+    "name": "Nicaragua"
+  },
+  {
+    "entity_id": "NL",
+    "level": "country",
+    "name": "Netherlands"
+  },
+  {
+    "entity_id": "NL11",
+    "level": "nuts2",
+    "name": "Groningen"
+  },
+  {
+    "entity_id": "NL12",
+    "level": "nuts2",
+    "name": "Friesland (NL)"
+  },
+  {
+    "entity_id": "NL13",
+    "level": "nuts2",
+    "name": "Drenthe"
+  },
+  {
+    "entity_id": "NL21",
+    "level": "nuts2",
+    "name": "Overijssel"
+  },
+  {
+    "entity_id": "NL22",
+    "level": "nuts2",
+    "name": "Gelderland"
+  },
+  {
+    "entity_id": "NL23",
+    "level": "nuts2",
+    "name": "Flevoland"
+  },
+  {
+    "entity_id": "NL32",
+    "level": "nuts2",
+    "name": "Noord-Holland"
+  },
+  {
+    "entity_id": "NL34",
+    "level": "nuts2",
+    "name": "Zeeland"
+  },
+  {
+    "entity_id": "NL35",
+    "level": "nuts2",
+    "name": "Utrecht"
+  },
+  {
+    "entity_id": "NL36",
+    "level": "nuts2",
+    "name": "Zuid-Holland"
+  },
+  {
+    "entity_id": "NL41",
+    "level": "nuts2",
+    "name": "Noord-Brabant"
+  },
+  {
+    "entity_id": "NL42",
+    "level": "nuts2",
+    "name": "Limburg (NL)"
+  },
+  {
+    "entity_id": "NO",
+    "level": "country",
+    "name": "Norway"
+  },
+  {
+    "entity_id": "NO02",
+    "level": "nuts2",
+    "name": "Innlandet"
+  },
+  {
+    "entity_id": "NO06",
+    "level": "nuts2",
+    "name": "Trøndelag/Trööndelage"
+  },
+  {
+    "entity_id": "NO07",
+    "level": "nuts2",
+    "name": "Nord-Norge"
+  },
+  {
+    "entity_id": "NO08",
+    "level": "nuts2",
+    "name": "Oslo og Viken"
+  },
+  {
+    "entity_id": "NO09",
+    "level": "nuts2",
+    "name": "Agder og Sør-Østlandet"
+  },
+  {
+    "entity_id": "NO0A",
+    "level": "nuts2",
+    "name": "Vestlandet"
+  },
+  {
+    "entity_id": "NO0B",
+    "level": "nuts2",
+    "name": "Svalbard og Jan Mayen"
+  },
+  {
+    "entity_id": "NP",
+    "level": "country",
+    "name": "Nepal"
+  },
+  {
+    "entity_id": "NR",
+    "level": "country",
+    "name": "Naoero"
+  },
+  {
+    "entity_id": "NU",
+    "level": "country",
+    "name": "Niue"
+  },
+  {
+    "entity_id": "NZ",
+    "level": "country",
+    "name": "New Zealand"
+  },
+  {
+    "entity_id": "OM",
+    "level": "country",
+    "name": "Oman"
+  },
+  {
+    "entity_id": "PA",
+    "level": "country",
+    "name": "Panama"
+  },
+  {
+    "entity_id": "PE",
+    "level": "country",
+    "name": "Peru"
+  },
+  {
+    "entity_id": "PF",
+    "level": "country",
+    "name": "French Polynesia"
+  },
+  {
+    "entity_id": "PG",
+    "level": "country",
+    "name": "Papua New Guinea"
+  },
+  {
+    "entity_id": "PH",
+    "level": "country",
+    "name": "Philippines"
+  },
+  {
+    "entity_id": "PK",
+    "level": "country",
+    "name": "Pakistan"
+  },
+  {
+    "entity_id": "PL",
+    "level": "country",
+    "name": "Poland"
+  },
+  {
+    "entity_id": "PL21",
+    "level": "nuts2",
+    "name": "Małopolskie"
+  },
+  {
+    "entity_id": "PL22",
+    "level": "nuts2",
+    "name": "Śląskie"
+  },
+  {
+    "entity_id": "PL41",
+    "level": "nuts2",
+    "name": "Wielkopolskie"
+  },
+  {
+    "entity_id": "PL42",
+    "level": "nuts2",
+    "name": "Zachodniopomorskie"
+  },
+  {
+    "entity_id": "PL43",
+    "level": "nuts2",
+    "name": "Lubuskie"
+  },
+  {
+    "entity_id": "PL51",
+    "level": "nuts2",
+    "name": "Dolnośląskie"
+  },
+  {
+    "entity_id": "PL52",
+    "level": "nuts2",
+    "name": "Opolskie"
+  },
+  {
+    "entity_id": "PL61",
+    "level": "nuts2",
+    "name": "Kujawsko-pomorskie"
+  },
+  {
+    "entity_id": "PL62",
+    "level": "nuts2",
+    "name": "Warmińsko-mazurskie"
+  },
+  {
+    "entity_id": "PL63",
+    "level": "nuts2",
+    "name": "Pomorskie"
+  },
+  {
+    "entity_id": "PL71",
+    "level": "nuts2",
+    "name": "Łódzkie"
+  },
+  {
+    "entity_id": "PL72",
+    "level": "nuts2",
+    "name": "Świętokrzyskie"
+  },
+  {
+    "entity_id": "PL81",
+    "level": "nuts2",
+    "name": "Lubelskie"
+  },
+  {
+    "entity_id": "PL82",
+    "level": "nuts2",
+    "name": "Podkarpackie"
+  },
+  {
+    "entity_id": "PL84",
+    "level": "nuts2",
+    "name": "Podlaskie"
+  },
+  {
+    "entity_id": "PL91",
+    "level": "nuts2",
+    "name": "Warszawski stołeczny"
+  },
+  {
+    "entity_id": "PL92",
+    "level": "nuts2",
+    "name": "Mazowiecki regionalny"
+  },
+  {
+    "entity_id": "PM",
+    "level": "country",
+    "name": "Saint Pierre and Miquelon"
+  },
+  {
+    "entity_id": "PN",
+    "level": "country",
+    "name": "Pitcairn Islands"
+  },
+  {
+    "entity_id": "PR",
+    "level": "country",
+    "name": "Puerto Rico"
+  },
+  {
+    "entity_id": "PS",
+    "level": "country",
+    "name": "Palestine"
+  },
+  {
+    "entity_id": "PT",
+    "level": "country",
+    "name": "Portugal"
+  },
+  {
+    "entity_id": "PT11",
+    "level": "nuts2",
+    "name": "Norte"
+  },
+  {
+    "entity_id": "PT15",
+    "level": "nuts2",
+    "name": "Algarve"
+  },
+  {
+    "entity_id": "PT19",
+    "level": "nuts2",
+    "name": "Centro (PT)"
+  },
+  {
+    "entity_id": "PT1A",
+    "level": "nuts2",
+    "name": "Grande Lisboa"
+  },
+  {
+    "entity_id": "PT1B",
+    "level": "nuts2",
+    "name": "Península de Setúbal"
+  },
+  {
+    "entity_id": "PT1C",
+    "level": "nuts2",
+    "name": "Alentejo"
+  },
+  {
+    "entity_id": "PT1D",
+    "level": "nuts2",
+    "name": "Oeste e Vale do Tejo"
+  },
+  {
+    "entity_id": "PT20",
+    "level": "nuts2",
+    "name": "Região Autónoma dos Açores"
+  },
+  {
+    "entity_id": "PT30",
+    "level": "nuts2",
+    "name": "Região Autónoma da Madeira"
+  },
+  {
+    "entity_id": "PW",
+    "level": "country",
+    "name": "Palau"
+  },
+  {
+    "entity_id": "PY",
+    "level": "country",
+    "name": "Paraguay"
+  },
+  {
+    "entity_id": "QA",
+    "level": "country",
+    "name": "Qatar"
+  },
+  {
+    "entity_id": "RO",
+    "level": "country",
+    "name": "Romania"
+  },
+  {
+    "entity_id": "RO11",
+    "level": "nuts2",
+    "name": "Nord-Vest"
+  },
+  {
+    "entity_id": "RO12",
+    "level": "nuts2",
+    "name": "Centru"
+  },
+  {
+    "entity_id": "RO21",
+    "level": "nuts2",
+    "name": "Nord-Est"
+  },
+  {
+    "entity_id": "RO22",
+    "level": "nuts2",
+    "name": "Sud-Est"
+  },
+  {
+    "entity_id": "RO31",
+    "level": "nuts2",
+    "name": "Sud-Muntenia"
+  },
+  {
+    "entity_id": "RO32",
+    "level": "nuts2",
+    "name": "Bucureşti-Ilfov"
+  },
+  {
+    "entity_id": "RO41",
+    "level": "nuts2",
+    "name": "Sud-Vest Oltenia"
+  },
+  {
+    "entity_id": "RO42",
+    "level": "nuts2",
+    "name": "Vest"
+  },
+  {
+    "entity_id": "RS",
+    "level": "country",
+    "name": "Serbia"
+  },
+  {
+    "entity_id": "RS11",
+    "level": "nuts2",
+    "name": "City of Belgrade"
+  },
+  {
+    "entity_id": "RS12",
+    "level": "nuts2",
+    "name": "Autonomous Province of Vojvodina"
+  },
+  {
+    "entity_id": "RS21",
+    "level": "nuts2",
+    "name": "Region Šumadije i Zapadne Srbije"
+  },
+  {
+    "entity_id": "RS22",
+    "level": "nuts2",
+    "name": "Region Južne i Istočne Srbije"
+  },
+  {
+    "entity_id": "RU",
+    "level": "country",
+    "name": "Russian Federation"
+  },
+  {
+    "entity_id": "RW",
+    "level": "country",
+    "name": "Rwanda"
+  },
+  {
+    "entity_id": "SA",
+    "level": "country",
+    "name": "Saudi Arabia"
+  },
+  {
+    "entity_id": "SB",
+    "level": "country",
+    "name": "Solomon Islands"
+  },
+  {
+    "entity_id": "SC",
+    "level": "country",
+    "name": "Seychelles"
+  },
+  {
+    "entity_id": "SD",
+    "level": "country",
+    "name": "Sudan"
+  },
+  {
+    "entity_id": "SE",
+    "level": "country",
+    "name": "Sweden"
+  },
+  {
+    "entity_id": "SE11",
+    "level": "nuts2",
+    "name": "Stockholm"
+  },
+  {
+    "entity_id": "SE12",
+    "level": "nuts2",
+    "name": "Östra Mellansverige"
+  },
+  {
+    "entity_id": "SE21",
+    "level": "nuts2",
+    "name": "Småland med öarna"
+  },
+  {
+    "entity_id": "SE22",
+    "level": "nuts2",
+    "name": "Sydsverige"
+  },
+  {
+    "entity_id": "SE23",
+    "level": "nuts2",
+    "name": "Västsverige"
+  },
+  {
+    "entity_id": "SE31",
+    "level": "nuts2",
+    "name": "Norra Mellansverige"
+  },
+  {
+    "entity_id": "SE32",
+    "level": "nuts2",
+    "name": "Mellersta Norrland"
+  },
+  {
+    "entity_id": "SE33",
+    "level": "nuts2",
+    "name": "Övre Norrland"
+  },
+  {
+    "entity_id": "SG",
+    "level": "country",
+    "name": "Singapore"
+  },
+  {
+    "entity_id": "SH",
+    "level": "country",
+    "name": "Saint Helena, Ascension and Tristan Da Cunha"
+  },
+  {
+    "entity_id": "SI",
+    "level": "country",
+    "name": "Slovenia"
+  },
+  {
+    "entity_id": "SI03",
+    "level": "nuts2",
+    "name": "Vzhodna Slovenija"
+  },
+  {
+    "entity_id": "SI04",
+    "level": "nuts2",
+    "name": "Zahodna Slovenija"
+  },
+  {
+    "entity_id": "SJ",
+    "level": "country",
+    "name": "Svalbard and Jan Mayen"
+  },
+  {
+    "entity_id": "SK",
+    "level": "country",
+    "name": "Slovakia"
+  },
+  {
+    "entity_id": "SK01",
+    "level": "nuts2",
+    "name": "Bratislavský kraj"
+  },
+  {
+    "entity_id": "SK02",
+    "level": "nuts2",
+    "name": "Západné Slovensko"
+  },
+  {
+    "entity_id": "SK03",
+    "level": "nuts2",
+    "name": "Stredné Slovensko"
+  },
+  {
+    "entity_id": "SK04",
+    "level": "nuts2",
+    "name": "Východné Slovensko"
+  },
+  {
+    "entity_id": "SL",
+    "level": "country",
+    "name": "Sierra Leone"
+  },
+  {
+    "entity_id": "SM",
+    "level": "country",
+    "name": "San Marino"
+  },
+  {
+    "entity_id": "SN",
+    "level": "country",
+    "name": "Senegal"
+  },
+  {
+    "entity_id": "SO",
+    "level": "country",
+    "name": "Somalia"
+  },
+  {
+    "entity_id": "SR",
+    "level": "country",
+    "name": "Suriname"
+  },
+  {
+    "entity_id": "SS",
+    "level": "country",
+    "name": "South Sudan"
+  },
+  {
+    "entity_id": "ST",
+    "level": "country",
+    "name": "São Tomé and Príncipe"
+  },
+  {
+    "entity_id": "SV",
+    "level": "country",
+    "name": "El Salvador"
+  },
+  {
+    "entity_id": "SX",
+    "level": "country",
+    "name": "Sint-Maarten"
+  },
+  {
+    "entity_id": "SY",
+    "level": "country",
+    "name": "Syria"
+  },
+  {
+    "entity_id": "SZ",
+    "level": "country",
+    "name": "Eswatini"
+  },
+  {
+    "entity_id": "TC",
+    "level": "country",
+    "name": "Turks and Caicos Islands"
+  },
+  {
+    "entity_id": "TD",
+    "level": "country",
+    "name": "Chad"
+  },
+  {
+    "entity_id": "TF",
+    "level": "country",
+    "name": "French Southern and Antarctic Lands"
+  },
+  {
+    "entity_id": "TG",
+    "level": "country",
+    "name": "Togo"
+  },
+  {
+    "entity_id": "TH",
+    "level": "country",
+    "name": "Thailand"
+  },
+  {
+    "entity_id": "TJ",
+    "level": "country",
+    "name": "Tajikistan"
+  },
+  {
+    "entity_id": "TK",
+    "level": "country",
+    "name": "Tokelau"
+  },
+  {
+    "entity_id": "TL",
+    "level": "country",
+    "name": "Timor-Leste"
+  },
+  {
+    "entity_id": "TM",
+    "level": "country",
+    "name": "Turkmenistan"
+  },
+  {
+    "entity_id": "TN",
+    "level": "country",
+    "name": "Tunisia"
+  },
+  {
+    "entity_id": "TO",
+    "level": "country",
+    "name": "Tonga"
+  },
+  {
+    "entity_id": "TR",
+    "level": "country",
+    "name": "Türkiye"
+  },
+  {
+    "entity_id": "TR10",
+    "level": "nuts2",
+    "name": "İstanbul"
+  },
+  {
+    "entity_id": "TR21",
+    "level": "nuts2",
+    "name": "Tekirdağ, Edirne, Kırklareli"
+  },
+  {
+    "entity_id": "TR22",
+    "level": "nuts2",
+    "name": "Balıkesir, Çanakkale"
+  },
+  {
+    "entity_id": "TR31",
+    "level": "nuts2",
+    "name": "İzmir"
+  },
+  {
+    "entity_id": "TR32",
+    "level": "nuts2",
+    "name": "Aydın, Denizli, Muğla"
+  },
+  {
+    "entity_id": "TR33",
+    "level": "nuts2",
+    "name": "Manisa, Afyonkarahisar, Kütahya, Uşak"
+  },
+  {
+    "entity_id": "TR41",
+    "level": "nuts2",
+    "name": "Bursa, Eskişehir, Bilecik"
+  },
+  {
+    "entity_id": "TR42",
+    "level": "nuts2",
+    "name": "Kocaeli, Sakarya, Düzce, Bolu, Yalova"
+  },
+  {
+    "entity_id": "TR51",
+    "level": "nuts2",
+    "name": "Ankara"
+  },
+  {
+    "entity_id": "TR52",
+    "level": "nuts2",
+    "name": "Konya, Karaman"
+  },
+  {
+    "entity_id": "TR61",
+    "level": "nuts2",
+    "name": "Antalya, Isparta, Burdur"
+  },
+  {
+    "entity_id": "TR62",
+    "level": "nuts2",
+    "name": "Adana, Mersin"
+  },
+  {
+    "entity_id": "TR63",
+    "level": "nuts2",
+    "name": "Hatay, Kahramanmaraş, Osmaniye"
+  },
+  {
+    "entity_id": "TR71",
+    "level": "nuts2",
+    "name": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir"
+  },
+  {
+    "entity_id": "TR72",
+    "level": "nuts2",
+    "name": "Kayseri, Sivas, Yozgat"
+  },
+  {
+    "entity_id": "TR81",
+    "level": "nuts2",
+    "name": "Zonguldak, Karabük, Bartın"
+  },
+  {
+    "entity_id": "TR82",
+    "level": "nuts2",
+    "name": "Kastamonu, Çankırı, Sinop"
+  },
+  {
+    "entity_id": "TR83",
+    "level": "nuts2",
+    "name": "Samsun, Tokat, Çorum, Amasya"
+  },
+  {
+    "entity_id": "TR90",
+    "level": "nuts2",
+    "name": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane"
+  },
+  {
+    "entity_id": "TRA1",
+    "level": "nuts2",
+    "name": "Erzurum, Erzincan, Bayburt"
+  },
+  {
+    "entity_id": "TRA2",
+    "level": "nuts2",
+    "name": "Ağrı, Kars, Iğdır, Ardahan"
+  },
+  {
+    "entity_id": "TRB1",
+    "level": "nuts2",
+    "name": "Malatya, Elazığ, Bingöl, Tunceli"
+  },
+  {
+    "entity_id": "TRB2",
+    "level": "nuts2",
+    "name": "Van, Muş, Bitlis, Hakkari"
+  },
+  {
+    "entity_id": "TRC1",
+    "level": "nuts2",
+    "name": "Gaziantep, Adıyaman, Kilis"
+  },
+  {
+    "entity_id": "TRC2",
+    "level": "nuts2",
+    "name": "Şanlıurfa, Diyarbakır"
+  },
+  {
+    "entity_id": "TRC3",
+    "level": "nuts2",
+    "name": "Mardin, Batman, Şırnak, Siirt"
+  },
+  {
+    "entity_id": "TT",
+    "level": "country",
+    "name": "Trinidad and Tobago"
+  },
+  {
+    "entity_id": "TV",
+    "level": "country",
+    "name": "Tuvalu"
+  },
+  {
+    "entity_id": "TZ",
+    "level": "country",
+    "name": "United Republic of Tanzania"
+  },
+  {
+    "entity_id": "UA",
+    "level": "country",
+    "name": "Ukraine"
+  },
+  {
+    "entity_id": "UG",
+    "level": "country",
+    "name": "Uganda"
+  },
+  {
+    "entity_id": "UK",
+    "level": "country",
+    "name": "United Kingdom"
+  },
+  {
+    "entity_id": "UM",
+    "level": "country",
+    "name": "United States Minor Outlying Islands"
+  },
+  {
+    "entity_id": "US",
+    "level": "country",
+    "name": "United States"
+  },
+  {
+    "entity_id": "UY",
+    "level": "country",
+    "name": "Uruguay"
+  },
+  {
+    "entity_id": "UZ",
+    "level": "country",
+    "name": "Uzbekistan"
+  },
+  {
+    "entity_id": "VA",
+    "level": "country",
+    "name": "Vatican City"
+  },
+  {
+    "entity_id": "VC",
+    "level": "country",
+    "name": "Saint Vincent and The Grenadines"
+  },
+  {
+    "entity_id": "VE",
+    "level": "country",
+    "name": "Venezuela"
+  },
+  {
+    "entity_id": "VG",
+    "level": "country",
+    "name": "British Virgin Islands"
+  },
+  {
+    "entity_id": "VI",
+    "level": "country",
+    "name": "Us Virgin Islands"
+  },
+  {
+    "entity_id": "VN",
+    "level": "country",
+    "name": "Viet nam"
+  },
+  {
+    "entity_id": "VU",
+    "level": "country",
+    "name": "Vanuatu"
+  },
+  {
+    "entity_id": "WF",
+    "level": "country",
+    "name": "Wallis and Futuna"
+  },
+  {
+    "entity_id": "WS",
+    "level": "country",
+    "name": "Samoa"
+  },
+  {
+    "entity_id": "XA",
+    "level": "country",
+    "name": "Paracel Islands"
+  },
+  {
+    "entity_id": "XB",
+    "level": "country",
+    "name": "Spratly Islands"
+  },
+  {
+    "entity_id": "XC",
+    "level": "country",
+    "name": "Aksai Chin"
+  },
+  {
+    "entity_id": "XD",
+    "level": "country",
+    "name": "Arunachal Pradesh"
+  },
+  {
+    "entity_id": "XE",
+    "level": "country",
+    "name": "China/India"
+  },
+  {
+    "entity_id": "XF",
+    "level": "country",
+    "name": "Hala'Ib Triangle"
+  },
+  {
+    "entity_id": "XG",
+    "level": "country",
+    "name": "Ilemi Triangle"
+  },
+  {
+    "entity_id": "XH",
+    "level": "country",
+    "name": "Jammu Kashmir"
+  },
+  {
+    "entity_id": "XI",
+    "level": "country",
+    "name": "Kuril Islands"
+  },
+  {
+    "entity_id": "XJ",
+    "level": "country",
+    "name": "Liancourt Rock"
+  },
+  {
+    "entity_id": "XJL",
+    "level": "country",
+    "name": "No mans land"
+  },
+  {
+    "entity_id": "XK00",
+    "level": "nuts2",
+    "name": "Kosovo"
+  },
+  {
+    "entity_id": "XL",
+    "level": "country",
+    "name": "Navassa Island"
+  },
+  {
+    "entity_id": "XM",
+    "level": "country",
+    "name": "Scarborough Reef"
+  },
+  {
+    "entity_id": "XN",
+    "level": "country",
+    "name": "Senkaku Islands"
+  },
+  {
+    "entity_id": "XO",
+    "level": "country",
+    "name": "Bassas Da India"
+  },
+  {
+    "entity_id": "XU",
+    "level": "country",
+    "name": "Abyei"
+  },
+  {
+    "entity_id": "XV",
+    "level": "country",
+    "name": "Bir Tawil (Disputed Territory)"
+  },
+  {
+    "entity_id": "XXR",
+    "level": "country",
+    "name": "Equatorial Guinea/Gabon (disputed territory) "
+  },
+  {
+    "entity_id": "XXS",
+    "level": "country",
+    "name": "Chagos Islands (disputed territory)"
+  },
+  {
+    "entity_id": "XXT",
+    "level": "country",
+    "name": "Sapodilla Cayes"
+  },
+  {
+    "entity_id": "XXW",
+    "level": "country",
+    "name": "Belize/Guatemala"
+  },
+  {
+    "entity_id": "XXY",
+    "level": "country",
+    "name": "Essequibo"
+  },
+  {
+    "entity_id": "YE",
+    "level": "country",
+    "name": "Yemen"
+  },
+  {
+    "entity_id": "ZA",
+    "level": "country",
+    "name": "South Africa"
+  },
+  {
+    "entity_id": "ZM",
+    "level": "country",
+    "name": "Zambia"
+  },
+  {
+    "entity_id": "ZW",
+    "level": "country",
+    "name": "Zimbabwe"
+  }
+]

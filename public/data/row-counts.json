@@ -1,0 +1,97 @@
+{
+  "saidi_unplanned_excl_exceptional": {
+    "rows": 234,
+    "values": 171,
+    "missing": 63
+  },
+  "saifi_unplanned_excl_exceptional": {
+    "rows": 234,
+    "values": 165,
+    "missing": 69
+  },
+  "saidi_planned": {
+    "rows": 234,
+    "values": 200,
+    "missing": 34
+  },
+  "saidi_unplanned_incl_exceptional": {
+    "rows": 234,
+    "values": 184,
+    "missing": 50
+  },
+  "saifi_planned": {
+    "rows": 234,
+    "values": 194,
+    "missing": 40
+  },
+  "saifi_unplanned_incl_exceptional": {
+    "rows": 234,
+    "values": 178,
+    "missing": 56
+  },
+  "caidi": {
+    "rows": 0,
+    "values": 0,
+    "missing": 0
+  },
+  "saidi_exceptional_gap": {
+    "rows": 0,
+    "values": 0,
+    "missing": 0
+  },
+  "renewable_share_gross_electricity_consumption": {
+    "rows": 250,
+    "values": 250,
+    "missing": 0
+  },
+  "net_electricity_imports_share": {
+    "rows": 274,
+    "values": 274,
+    "missing": 0
+  },
+  "electricity_use_per_person": {
+    "rows": 241,
+    "values": 241,
+    "missing": 0
+  },
+  "household_electricity_price": {
+    "rows": 41,
+    "values": 41,
+    "missing": 0
+  },
+  "gdp_per_capita_pps_nuts2": {
+    "rows": 1879,
+    "values": 1879,
+    "missing": 0
+  },
+  "unemployment_rate_nuts2": {
+    "rows": 2263,
+    "values": 2263,
+    "missing": 0
+  },
+  "life_expectancy_at_birth_nuts2": {
+    "rows": 1876,
+    "values": 1876,
+    "missing": 0
+  },
+  "at_risk_of_poverty_or_social_exclusion_nuts2": {
+    "rows": 1847,
+    "values": 1847,
+    "missing": 0
+  },
+  "unable_to_keep_home_warm": {
+    "rows": 237,
+    "values": 237,
+    "missing": 0
+  },
+  "population_nuts2": {
+    "rows": 2384,
+    "values": 2384,
+    "missing": 0
+  },
+  "human_development_index": {
+    "rows": 47,
+    "values": 47,
+    "missing": 0
+  }
+}

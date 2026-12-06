@@ -1,0 +1,3777 @@
+{
+  "retrievedAt": "2026-11-16T04:12:14.533012+00:00",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "indicators": {
+    "saidi_planned": {
+      "nValue": 198,
+      "nMissing": 34,
+      "nDifferentDefinition": 2,
+      "nDefaultSeries": 198,
+      "nHumanChecked": 50,
+      "nCountriesWithDefaultValues": 33,
+      "source_indicator": "saidi_planned"
+    },
+    "saidi_unplanned_incl_exceptional": {
+      "nValue": 172,
+      "nMissing": 50,
+      "nDifferentDefinition": 12,
+      "nDefaultSeries": 172,
+      "nHumanChecked": 64,
+      "nCountriesWithDefaultValues": 29,
+      "source_indicator": "saidi_unplanned_with_exceptional"
+    },
+    "saidi_unplanned_excl_exceptional": {
+      "nValue": 159,
+      "nMissing": 63,
+      "nDifferentDefinition": 12,
+      "nDefaultSeries": 159,
+      "nHumanChecked": 45,
+      "nCountriesWithDefaultValues": 27,
+      "source_indicator": "saidi_unplanned_without_exceptional"
+    },
+    "saifi_planned": {
+      "nValue": 192,
+      "nMissing": 40,
+      "nDifferentDefinition": 2,
+      "nDefaultSeries": 192,
+      "nHumanChecked": 62,
+      "nCountriesWithDefaultValues": 32,
+      "source_indicator": "saifi_planned"
+    },
+    "saifi_unplanned_incl_exceptional": {
+      "nValue": 166,
+      "nMissing": 56,
+      "nDifferentDefinition": 12,
+      "nDefaultSeries": 166,
+      "nHumanChecked": 64,
+      "nCountriesWithDefaultValues": 28,
+      "source_indicator": "saifi_unplanned_with_exceptional"
+    },
+    "saifi_unplanned_excl_exceptional": {
+      "nValue": 153,
+      "nMissing": 69,
+      "nDifferentDefinition": 12,
+      "nDefaultSeries": 153,
+      "nHumanChecked": 63,
+      "nCountriesWithDefaultValues": 26,
+      "source_indicator": "saifi_unplanned_without_exceptional"
+    }
+  },
+  "countries": [
+    {
+      "geo": "AL",
+      "countryCode": "AL",
+      "country": "Albania",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "AT",
+      "countryCode": "AT",
+      "country": "Austria",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "BE",
+      "countryCode": "BE",
+      "country": "Belgium",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 0,
+          "nMissing": 4,
+          "nDifferentDefinition": 2,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 0,
+          "nDifferentDefinition": 6,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "different-definition",
+            "2020": "different-definition",
+            "2021": "different-definition",
+            "2022": "different-definition",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 0,
+          "nMissing": 4,
+          "nDifferentDefinition": 2,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 0,
+          "nDifferentDefinition": 6,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "different-definition",
+            "2020": "different-definition",
+            "2021": "different-definition",
+            "2022": "different-definition",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "BA",
+      "countryCode": "BA",
+      "country": "Bosnia and Herzegovina",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "BG",
+      "countryCode": "BG",
+      "country": "Bulgaria",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "HR",
+      "countryCode": "HR",
+      "country": "Croatia",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "CY",
+      "countryCode": "CY",
+      "country": "Cyprus",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "CZ",
+      "countryCode": "CZ",
+      "country": "Czechia",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "DK",
+      "countryCode": "DK",
+      "country": "Denmark",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "EE",
+      "countryCode": "EE",
+      "country": "Estonia",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "FI",
+      "countryCode": "FI",
+      "country": "Finland",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "FR",
+      "countryCode": "FR",
+      "country": "France",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 0,
+          "nDifferentDefinition": 6,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "different-definition",
+            "2020": "different-definition",
+            "2021": "different-definition",
+            "2022": "different-definition",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 0,
+          "nDifferentDefinition": 6,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "different-definition",
+            "2020": "different-definition",
+            "2021": "different-definition",
+            "2022": "different-definition",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        }
+      }
+    },
+    {
+      "geo": "GE",
+      "countryCode": "GE",
+      "country": "Georgia",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "DE",
+      "countryCode": "DE",
+      "country": "Germany",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "EL",
+      "countryCode": "EL",
+      "country": "Greece",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 0,
+          "nDifferentDefinition": 6,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "different-definition",
+            "2020": "different-definition",
+            "2021": "different-definition",
+            "2022": "different-definition",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 0,
+          "nDifferentDefinition": 6,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "different-definition",
+            "2020": "different-definition",
+            "2021": "different-definition",
+            "2022": "different-definition",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 0,
+          "nDifferentDefinition": 6,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "different-definition",
+            "2020": "different-definition",
+            "2021": "different-definition",
+            "2022": "different-definition",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 0,
+          "nDifferentDefinition": 6,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "different-definition",
+            "2020": "different-definition",
+            "2021": "different-definition",
+            "2022": "different-definition",
+            "2023": "different-definition",
+            "2024": "different-definition"
+          }
+        }
+      }
+    },
+    {
+      "geo": "HU",
+      "countryCode": "HU",
+      "country": "Hungary",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "IS",
+      "countryCode": "IS",
+      "country": "Iceland",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "IE",
+      "countryCode": "IE",
+      "country": "Ireland",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "IT",
+      "countryCode": "IT",
+      "country": "Italy",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "KS",
+      "countryCode": "KS",
+      "country": "Kosovo",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "LV",
+      "countryCode": "LV",
+      "country": "Latvia",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "LT",
+      "countryCode": "LT",
+      "country": "Lithuania",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "LU",
+      "countryCode": "LU",
+      "country": "Luxembourg",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "MT",
+      "countryCode": "MT",
+      "country": "Malta",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "MD",
+      "countryCode": "MD",
+      "country": "Moldova",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "ME",
+      "countryCode": "ME",
+      "country": "Montenegro",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "MK",
+      "countryCode": "MK",
+      "country": "North Macedonia",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 5,
+          "nMissing": 1,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 5,
+          "byYear": {
+            "2019": "missing",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 5,
+          "nMissing": 1,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 5,
+          "byYear": {
+            "2019": "missing",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "NO",
+      "countryCode": "NO",
+      "country": "Norway",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "PL",
+      "countryCode": "PL",
+      "country": "Poland",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "PT",
+      "countryCode": "PT",
+      "country": "Portugal",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "RO",
+      "countryCode": "RO",
+      "country": "Romania",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "RS",
+      "countryCode": "RS",
+      "country": "Serbia",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "SI",
+      "countryCode": "SI",
+      "country": "Slovenia",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "ES",
+      "countryCode": "ES",
+      "country": "Spain",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "SE",
+      "countryCode": "SE",
+      "country": "Sweden",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "CH",
+      "countryCode": "CH",
+      "country": "Switzerland",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "NL",
+      "countryCode": "NL",
+      "country": "The Netherlands",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 0,
+          "nMissing": 6,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 0,
+          "byYear": {
+            "2019": "missing",
+            "2020": "missing",
+            "2021": "missing",
+            "2022": "missing",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    },
+    {
+      "geo": "UA",
+      "countryCode": "UA",
+      "country": "Ukraine",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        }
+      }
+    },
+    {
+      "geo": "UK",
+      "countryCode": "GB",
+      "country": "United Kingdom",
+      "indicators": {
+        "saidi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saidi_unplanned_incl_exceptional": {
+          "nValue": 4,
+          "nMissing": 2,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 4,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saidi_unplanned_excl_exceptional": {
+          "nValue": 4,
+          "nMissing": 2,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 4,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_planned": {
+          "nValue": 6,
+          "nMissing": 0,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 6,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "value",
+            "2024": "value"
+          }
+        },
+        "saifi_unplanned_incl_exceptional": {
+          "nValue": 4,
+          "nMissing": 2,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 4,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        },
+        "saifi_unplanned_excl_exceptional": {
+          "nValue": 4,
+          "nMissing": 2,
+          "nDifferentDefinition": 0,
+          "nDefaultSeries": 4,
+          "byYear": {
+            "2019": "value",
+            "2020": "value",
+            "2021": "value",
+            "2022": "value",
+            "2023": "missing",
+            "2024": "missing"
+          }
+        }
+      }
+    }
+  ],
+  "allIndicators": {
+    "saidi_unplanned_excl_exceptional": {
+      "level": "country",
+      "nEntitiesExpected": 39,
+      "nExpected": 234,
+      "nValue": 159,
+      "nDifferentDefinition": 12,
+      "nMissing": 63,
+      "latestYear": 2024
+    },
+    "saifi_unplanned_excl_exceptional": {
+      "level": "country",
+      "nEntitiesExpected": 39,
+      "nExpected": 234,
+      "nValue": 153,
+      "nDifferentDefinition": 12,
+      "nMissing": 69,
+      "latestYear": 2024
+    },
+    "saidi_planned": {
+      "level": "country",
+      "nEntitiesExpected": 39,
+      "nExpected": 234,
+      "nValue": 198,
+      "nDifferentDefinition": 2,
+      "nMissing": 34,
+      "latestYear": 2024
+    },
+    "saidi_unplanned_incl_exceptional": {
+      "level": "country",
+      "nEntitiesExpected": 39,
+      "nExpected": 234,
+      "nValue": 172,
+      "nDifferentDefinition": 12,
+      "nMissing": 50,
+      "latestYear": 2024
+    },
+    "saifi_planned": {
+      "level": "country",
+      "nEntitiesExpected": 39,
+      "nExpected": 234,
+      "nValue": 192,
+      "nDifferentDefinition": 2,
+      "nMissing": 40,
+      "latestYear": 2024
+    },
+    "saifi_unplanned_incl_exceptional": {
+      "level": "country",
+      "nEntitiesExpected": 39,
+      "nExpected": 234,
+      "nValue": 166,
+      "nDifferentDefinition": 12,
+      "nMissing": 56,
+      "latestYear": 2024
+    },
+    "renewable_share_gross_electricity_consumption": {
+      "level": "country",
+      "nEntitiesExpected": 50,
+      "nExpected": 350,
+      "nValue": 250,
+      "nDifferentDefinition": 0,
+      "nMissing": 100,
+      "latestYear": 2025
+    },
+    "net_electricity_imports_share": {
+      "level": "country",
+      "nEntitiesExpected": 50,
+      "nExpected": 350,
+      "nValue": 274,
+      "nDifferentDefinition": 0,
+      "nMissing": 76,
+      "latestYear": 2025
+    },
+    "electricity_use_per_person": {
+      "level": "country",
+      "nEntitiesExpected": 50,
+      "nExpected": 350,
+      "nValue": 241,
+      "nDifferentDefinition": 0,
+      "nMissing": 109,
+      "latestYear": 2025
+    },
+    "household_electricity_price": {
+      "level": "country",
+      "nEntitiesExpected": 50,
+      "nExpected": 150,
+      "nValue": 41,
+      "nDifferentDefinition": 0,
+      "nMissing": 109,
+      "latestYear": 2026
+    },
+    "gdp_per_capita_pps_nuts2": {
+      "level": "nuts2",
+      "nEntitiesExpected": 354,
+      "nExpected": 2478,
+      "nValue": 1686,
+      "nDifferentDefinition": 0,
+      "nMissing": 792,
+      "latestYear": 2024
+    },
+    "unemployment_rate_nuts2": {
+      "level": "nuts2",
+      "nEntitiesExpected": 354,
+      "nExpected": 2478,
+      "nValue": 2030,
+      "nDifferentDefinition": 0,
+      "nMissing": 448,
+      "latestYear": 2025
+    },
+    "life_expectancy_at_birth_nuts2": {
+      "level": "nuts2",
+      "nEntitiesExpected": 354,
+      "nExpected": 2478,
+      "nValue": 1672,
+      "nDifferentDefinition": 0,
+      "nMissing": 806,
+      "latestYear": 2024
+    },
+    "at_risk_of_poverty_or_social_exclusion_nuts2": {
+      "level": "nuts2",
+      "nEntitiesExpected": 354,
+      "nExpected": 2478,
+      "nValue": 1626,
+      "nDifferentDefinition": 0,
+      "nMissing": 852,
+      "latestYear": 2025
+    },
+    "unable_to_keep_home_warm": {
+      "level": "country",
+      "nEntitiesExpected": 50,
+      "nExpected": 350,
+      "nValue": 237,
+      "nDifferentDefinition": 0,
+      "nMissing": 113,
+      "latestYear": 2025
+    },
+    "population_nuts2": {
+      "level": "nuts2",
+      "nEntitiesExpected": 354,
+      "nExpected": 2478,
+      "nValue": 2133,
+      "nDifferentDefinition": 0,
+      "nMissing": 345,
+      "latestYear": 2025
+    },
+    "human_development_index": {
+      "level": "country",
+      "nEntitiesExpected": 50,
+      "nExpected": 50,
+      "nValue": 47,
+      "nDifferentDefinition": 0,
+      "nMissing": 3,
+      "latestYear": 2023
+    }
+  },
+  "summaryYears": [
+    2019,
+    2025
+  ]
+}
