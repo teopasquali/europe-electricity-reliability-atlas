@@ -4,28 +4,7 @@ A static React and TypeScript atlas for comparing country-level electricity reli
 
 This project is an extension of my STA130 project, applying statistical reasoning and data visualization to electricity reliability across Europe.
 
-## Setup
-
-- Node.js 20+ and npm
-- Python 3.10+ and pip
-
-```powershell
-npm.cmd install
-python -m pip install -r pipeline/requirements.txt
-python pipeline/run_pipeline.py
-npm.cmd run dev
-```
-
-The pipeline downloads the selected Eurostat series, UNDP HDI, and Eurostat GISCO boundaries. It reads the extracted CEER observations from `pipeline/input/reliability.csv`. It writes:
-
-- `public/data/observations.csv` and `observations.json`: the tidy table (`entity_id`, `level`, `indicator_id`, `year`, `value`, `unit`, `flag`)
-- `public/data/indicators.json`: definitions and the 12 map-enabled measures grouped by domain
-- `public/data/entities.json`: country and NUTS 2 labels
-- `public/data/coverage.json`: CEER country-by-indicator coverage and counts for all source indicators
-- `public/data/metadata.json` and `row-counts.json`: retrieval information, methods, limitations, and per-indicator row counts
-- `public/data/countries.geojson` and `nuts2-2024.geojson`: map boundaries
-
-Source observations are never interpolated or substituted. CEER’s six published SAIDI/SAIFI variants remain in the tidy download. The map selector uses only unplanned SAIDI and SAIFI excluding exceptional events. Rows with a different-definition flag are excluded from those headline series.
+The project can be accessed through Deployments -> GitHub Pages.
 
 ## Data definitions
 
@@ -74,10 +53,6 @@ The atlas map uses four fixed duration bands for unplanned outage duration (<30,
 ## Reading the analysis
 
 The Data analysis tab starts with a plain-language summary, then shows a value histogram with average and middle-value markers and a normal-curve reference, a scatter plot comparing two measures for places with matching data, the ten highest reported values, a selected place’s annual series, exceptional-event differences, and source coverage. The measure, year, geography, and comparison-measure controls filter the relevant charts. Scatter plots summarize the direction of an observed relationship; they do not imply cause and effect. The normal curve is a visual reference, not a claim that the observations follow a normal distribution. Detailed records and the country-by-year CEER matrix are under Method. The page does not calculate regressions, Q–Q diagnostics, Lorenz curves, or Moran’s I.
-
-## Images
-
-The three editor-supplied photographs are self-hosted as WebP files in `public/images/`. Their dimensions are reserved in the page layout, and images below the opening section load lazily.
 
 ## Validation
 
