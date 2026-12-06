@@ -5,6 +5,7 @@ A static React and TypeScript atlas for comparing country-level electricity reli
 This project is an extension of my STA130 project, applying statistical reasoning and data visualization to electricity reliability across Europe.
 
 The project can be accessed through Deployments -> GitHub Pages, or by clicking the following link:
+
 https://teopasquali.github.io/europe-electricity-reliability-atlas/
 
 ## Data definitions
