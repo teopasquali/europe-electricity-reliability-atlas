@@ -6,7 +6,7 @@ This project is an extension of my STA130 project, applying statistical reasonin
 
 The project can be accessed through Deployments -> GitHub Pages, or by clicking the following link:
 
-https://teopasquali.github.io/europe-electricity-reliability-atlas/
+https://teopasquali.github.io/europe-electricity-reliability-atlas
 
 ## Data definitions
 
