@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState, type KeyboardEvent } from "react";
 import * as d3 from "d3";
-import { isIndicatorId, loadAtlasData } from "./data";
+import { isIndicatorId, loadAtlasData, publicAsset } from "./data";
 import { caidi, exceptionalEventGap, pearson, summarize } from "./statistics";
 import type {
   AtlasData,
@@ -877,8 +877,8 @@ function App() {
               <a className="text-link" href="#atlas">Explore the map <span aria-hidden="true">↓</span></a>
             </div>
             <figure className="editorial-photo opener-photo">
-              <img src="/images/power-grid-lines.webp"
-                srcSet="/images/power-grid-lines-480.webp 480w, /images/power-grid-lines.webp 1200w"
+              <img src={publicAsset("images/power-grid-lines.webp")}
+                srcSet={`${publicAsset("images/power-grid-lines-480.webp")} 480w, ${publicAsset("images/power-grid-lines.webp")} 1200w`}
                 sizes="(max-width: 680px) calc(100vw - 36px), 50vw"
                 alt="High-voltage power lines cross flat farmland beneath a bright sky."
                 width="1200" height="675" loading="eager" />
@@ -941,7 +941,7 @@ function App() {
                         <span className="unit-note">Country values are population-weighted means of available NUTS 2 values; regional coverage can be partial.</span>}
                       <span className="unit-note">Unit: {indicator.unit}</span>
                     </p>
-                    <a className="download-link" href="/data/observations.csv" download="europe-reliability-gap-atlas-observations.csv">
+                    <a className="download-link" href={publicAsset("data/observations.csv")} download="europe-reliability-gap-atlas-observations.csv">
                       Download tidy data <span aria-hidden="true">↓</span>
                     </a>
                   </aside>
@@ -977,8 +977,8 @@ function App() {
             </div>
           </div>
           <figure className="editorial-photo village-photo">
-            <img src="/images/village-power-lines.webp"
-              srcSet="/images/village-power-lines-480.webp 480w, /images/village-power-lines.webp 1024w"
+            <img src={publicAsset("images/village-power-lines.webp")}
+              srcSet={`${publicAsset("images/village-power-lines-480.webp")} 480w, ${publicAsset("images/village-power-lines.webp")} 1024w`}
               sizes="(max-width: 680px) calc(100vw - 36px), 45vw"
               alt="A rural village street beneath overhead power lines, with a stork nest on a utility pole."
               width="1024" height="680" loading="lazy" />
@@ -1220,8 +1220,8 @@ function App() {
             <p>Each value carries its source year. Country and NUTS 2 observations are kept separate.</p>
           </div>
           <figure className="editorial-photo solar-photo">
-            <img src="/images/solar-farm.webp"
-              srcSet="/images/solar-farm-480.webp 480w, /images/solar-farm.webp 840w"
+            <img src={publicAsset("images/solar-farm.webp")}
+              srcSet={`${publicAsset("images/solar-farm-480.webp")} 480w, ${publicAsset("images/solar-farm.webp")} 840w`}
               sizes="(max-width: 680px) calc(100vw - 36px), 880px"
               alt="Rows of solar panels stretch across a large field in the evening light."
               width="840" height="430" loading="lazy" />
@@ -1493,7 +1493,7 @@ function App() {
       <footer className="publication-footer">
         <span>Europe’s Reliability Gap Atlas</span>
         <span>Country and regional observations · source years vary</span>
-        <a className="download-link" href="/data/observations.csv" download="europe-reliability-gap-atlas-observations.csv">
+        <a className="download-link" href={publicAsset("data/observations.csv")} download="europe-reliability-gap-atlas-observations.csv">
           Download observations <span aria-hidden="true">↓</span>
         </a>
       </footer>

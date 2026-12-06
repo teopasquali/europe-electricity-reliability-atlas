@@ -30,6 +30,10 @@ const indicatorIds: IndicatorId[] = [
   "human_development_index",
 ];
 
+export function publicAsset(path: string): string {
+  return `${import.meta.env.BASE_URL}${path}`;
+}
+
 function isRecord(value: unknown): value is Record<string, unknown> {
   return value !== null && typeof value === "object" && !Array.isArray(value);
 }
@@ -104,13 +108,13 @@ async function loadJson(url: string): Promise<unknown> {
 export async function loadAtlasData(): Promise<AtlasData> {
   const [observationsData, indicatorsData, entitiesData, metadataData, countryGeojsonData, nuts2GeojsonData, coverageData] =
     await Promise.all([
-      loadJson("/data/observations.json"),
-      loadJson("/data/indicators.json"),
-      loadJson("/data/entities.json"),
-      loadJson("/data/metadata.json"),
-      loadJson("/data/countries.geojson"),
-      loadJson("/data/nuts2-2024.geojson"),
-      loadJson("/data/coverage.json"),
+      loadJson(publicAsset("data/observations.json")),
+      loadJson(publicAsset("data/indicators.json")),
+      loadJson(publicAsset("data/entities.json")),
+      loadJson(publicAsset("data/metadata.json")),
+      loadJson(publicAsset("data/countries.geojson")),
+      loadJson(publicAsset("data/nuts2-2024.geojson")),
+      loadJson(publicAsset("data/coverage.json")),
     ]);
 
   if (!Array.isArray(observationsData) || !observationsData.every(isObservation)) {
